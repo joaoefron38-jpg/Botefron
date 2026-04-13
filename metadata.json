@@ -1,0 +1,7 @@
+{
+  "name": "𝕰𝚏𝚛𝚘𝚗.𝙸𝙰",
+  "description": "Uma suite criativa ultra-premium de IA, apresentando raciocínio avançado, geração visual e síntese neural de voz.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
